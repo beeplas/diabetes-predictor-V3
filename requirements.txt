@@ -1,0 +1,28 @@
+# Data Processing & ML
+numpy
+pandas
+scikit-learn
+imbalanced-learn
+scipy
+joblib
+
+# Database & Environment
+sqlalchemy
+psycopg2-binary
+python-dotenv
+
+# API & Web Frameworks
+fastapi
+uvicorn[standard]>=0.24
+pydantic>=2.4
+python-multipart>=0.0.0
+
+# Visualization & Interactive
+streamlit
+plotly
+matplotlib>=3.7
+seaborn>=0.12
+
+# Development & Notebooks
+notebook
+ipykernel
