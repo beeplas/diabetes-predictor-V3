@@ -16,9 +16,10 @@ fastapi
 uvicorn[standard]>=0.24
 pydantic>=2.4
 python-multipart>=0.0.0
+altair>=4.0
+streamlit>=1.24.0
 
 
-streamlit
 plotly
 matplotlib>=3.7
 seaborn>=0.12
@@ -26,4 +27,5 @@ seaborn>=0.12
 
 notebook
 ipykernel
+
 
